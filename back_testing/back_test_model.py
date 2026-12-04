@@ -102,6 +102,6 @@ y = temperature.loc[winter_data.index]
 
 print(X.shape)
 print(y.shape)
-print(" Data Processsing and Handling Complet ")
+print(" Data Processsing and Handling Complete ")
 
 
